@@ -59,7 +59,7 @@ tableOfContents: false
 </tr>
 </tbody>
 </table>
-<details class="wiki-table-source"><summary>Original table source</summary><pre><code>{| class="wikitable"
+<details class="wiki-table-source" data-pagefind-ignore><summary>Original table source</summary><pre><code>{| class="wikitable"
 |-
 ! fields !! description
 |-
@@ -94,7 +94,7 @@ tableOfContents: false
 </tr>
 </tbody>
 </table>
-<details class="wiki-table-source"><summary>Original table source</summary><pre><code>{| class="wikitable"
+<details class="wiki-table-source" data-pagefind-ignore><summary>Original table source</summary><pre><code>{| class="wikitable"
 |-
 ! fields !! description
 |-
