@@ -111,7 +111,7 @@ tableOfContents: false
 BuyerMultiSigPubKeyHex: &lt;hex value&gt;
 SellerMultiSigPubKeyHex: &lt;hex value&gt;</code></pre>
 <h2 id="get-private-keys"> Get private keys </h2>
-<p>In Bisq 1 v1.10.11, keep private keys inside Bisq. After you import the unsigned transaction (see <a href="#sign-transaction">Sign Transaction</a>), LOCATE KEY IN WALLET on the SIGN screen finds your key for this trade in the wallet and fills the <code>privateKeyHex</code> field; GENERATE SIGNATURE then signs on your computer. Share only the resulting signature: never send a private key or seed words to the mediator or anyone else.</p>
+<p>Keep private keys inside Bisq. After you import the unsigned transaction (see <a href="#sign-transaction">Sign Transaction</a>), LOCATE KEY IN WALLET on the SIGN screen finds your key for this trade in the wallet and fills the <code>privateKeyHex</code> field; GENERATE SIGNATURE then signs on your computer. Share only the resulting signature: never send a private key or seed words to the mediator or anyone else.</p>
 <p>If the field shows Not found in wallet, check that Bisq is running with the data directory you used for this trade; do not paste a key from anywhere else, and ask the mediator for help. You do not need to remove your wallet password: Bisq uses the password you entered at startup.</p>
 <p>This replaces the original 2021 steps, which copied wallet data including private keys into a text editor and saved the key in a bisqWallet.txt file.</p>
 <h2 id="get-payout-addresses"> Get payout addresses </h2>
