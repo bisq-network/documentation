@@ -30,7 +30,7 @@ jobs:
           # (scripts/lib/article-history.mjs), and scripts/check-shared-values.mjs compares the merge
           # commit with its parent (main) to hint at figures typed by hand and summarize changed values.
           fetch-depth: 0
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           cache: npm
